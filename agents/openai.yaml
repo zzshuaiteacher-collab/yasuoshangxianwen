@@ -1,0 +1,3 @@
+display_name: 自动化机会审计器
+short_description: 回顾最近工作历史，找出值得做成 Skill、Agent 或 Automation 的重复工作流。
+default_prompt: "请回顾我最近30天的工作历史，找出值得自动化或标准化的重复工作流，先输出候选清单并等我确认，不要擅自创建资产。"
